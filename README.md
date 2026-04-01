@@ -1,16 +1,26 @@
-# React + Vite
+# Sankey Budget Flow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Интерактивная Sankey-диаграмма для визуализации личного бюджета.
 
-Currently, two official plugins are available:
+## Возможности
+- 4 уровня: доходы → бюджет → расходы → подкатегории
+- Группировка мелких расходов в отдельную ветку
+- Десктоп: hover-тултипы с детализацией, highlight цепочки
+- Мобилка: bottom sheet, pinch-to-zoom, переключатель Диаграмма/Список
+- Двуязычный интерфейс RU/EN (?lang=en)
+- Адаптивная вёрстка
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Стек
+React + D3.js + Vite
 
-## React Compiler
+## Демо
+https://exp.inforobot.space/sankey/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Статья
+https://habr.com/ru/articles/1016620/
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Запуск
+```bash
+npm install
+npm run dev
+```
